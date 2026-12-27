@@ -1,12 +1,18 @@
+# The home page is /index.html, served at the root with no redirect.
+# These send the old addresses there.
+
 [[redirects]]
-  from = "/"
-  to = "/home/index.html"
+  from = "/home"
+  to = "/"
   status = 301
 
 [[redirects]]
-  from = "/about.html"
-  to = "/about"
+  from = "/home/index.html"
+  to = "/"
   status = 301
-  force = false
-  query = {path = ":path"}
-  conditions = {Language = ["en"], Country = ["US"], Role = ["admin"]}
+
+[[redirects]]
+  from = "/softwares/*"
+  to = "/#products"
+  status = 301
+  force = true

@@ -1,13 +1,316 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=/home/index.html">
-  <link rel="canonical" href="/home/index.html">
-  <script>window.location.replace('/home/index.html');</script>
-  <title>buenavistalab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Buena Vista Lab</title>
+  <meta name="description" content="A creative tech studio for brands that want software, design, and strategy in one place.">
+  <meta name="theme-color" content="#02030f">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://buenavistalab.com/">
+  <link rel="icon" href="/img/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://buenavistalab.com/">
+  <meta property="og:title" content="Buena Vista Lab">
+  <meta property="og:description" content="Software with a view.">
+  <meta property="og:image" content="https://buenavistalab.com/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@500&family=IBM+Plex+Mono&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8KYEHPB7X"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-E8KYEHPB7X');
+  </script>
 </head>
+
 <body>
-  <p><a href="/home/index.html">Go to home</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a href="/"><img src="/img/bvl.svg" width="1400" height="577" alt="Buena Vista Lab"></a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#clients">Clients</a>
+      <a href="#lab">Lab</a>
+    </nav>
+    <a href="#contact">Contact us</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="vista"><canvas data-scene="land" aria-hidden="true"></canvas></div>
+      <div class="copy">
+        <h1>Software<br>with a <span class="cut">view</span></h1>
+        <p>A creative tech studio for brands that want software, design, and strategy in one place.</p>
+        <a class="key" href="#contact">Contact us</a>
+      </div>
+      <div class="gauge">
+        <div class="box clock">
+          <svg viewBox="0 0 14 30" aria-hidden="true"><path d="m1 8 6-6 6 6M1 18l6-6 6 6M1 28l6-6 6 6"/></svg>
+          <span><span class="city">São Paulo</span><time></time></span>
+        </div>
+        <div class="box count">
+          <span>Works on file:</span>
+          <span class="big">37</span>
+          <span>Sites, stores, apps, ads</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="head">
+        <h2>All the work</h2>
+        <div class="filter" role="group" aria-label="Filter works" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="campaign" aria-pressed="false">Campaigns</button>
+          <button type="button" data-filter="site" aria-pressed="false">Sites</button>
+          <button type="button" data-filter="store" aria-pressed="false">Stores</button>
+          <button type="button" data-filter="app" aria-pressed="false">Apps</button>
+        </div>
+      </div>
+      <div class="wall">
+        <figure class="cell huge" data-kind="campaign">
+          <a href="/img/work/kibon.webp"><img src="/img/work/kibon-s.webp" srcset="/img/work/kibon-s.webp 960w, /img/work/kibon.webp 1250w" sizes="(max-width: 1000px) 94vw, 48vw" width="1250" height="1243" alt="White chocolate ice cream bar planted in a pot, with a watering can above it" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Kibon</strong> <span>Key visual</span></figcaption>
+        </figure>
+        <div class="cell tally"><span>Works on file</span><span class="big">37</span></div>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/bblend-cap.webp"><img src="/img/work/bblend-cap-s.webp" srcset="/img/work/bblend-cap-s.webp 960w, /img/work/bblend-cap.webp 1900w" sizes="(max-width: 1000px) 46vw, 24vw" width="1900" height="1059" alt="B.blend Cápsulas home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>B.blend Cápsulas</strong> <span>VTEX store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/jessyca.webp"><img src="/img/work/jessyca-s.webp" srcset="/img/work/jessyca-s.webp 960w, /img/work/jessyca.webp 1917w" sizes="(max-width: 1000px) 46vw, 24vw" width="1917" height="969" alt="Jessyca Creative home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Jessyca Creative</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/zinetrip.webp"><img src="/img/work/zinetrip-s.webp" srcset="/img/work/zinetrip-s.webp 960w, /img/work/zinetrip.webp 1898w" sizes="(max-width: 1000px) 46vw, 24vw" width="1898" height="970" alt="ZineTrip home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>ZineTrip</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/lar-home-decor.webp"><img src="/img/work/lar-home-decor-s.webp" srcset="/img/work/lar-home-decor-s.webp 960w, /img/work/lar-home-decor.webp 1909w" sizes="(max-width: 1000px) 46vw, 24vw" width="1909" height="965" alt="L’ar Home Decor home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>L’ar Home Decor</strong> <span>Shopify store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/bdd.webp"><img src="/img/work/bdd-s.webp" srcset="/img/work/bdd-s.webp 960w, /img/work/bdd.webp 1889w" sizes="(max-width: 1000px) 46vw, 24vw" width="1889" height="959" alt="Botanic Daily Data home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Botanic Daily Data</strong> <span>App</span></figcaption>
+        </figure>
+        <figure class="cell tall" data-kind="campaign">
+          <a href="/img/work/saraiva.webp"><img src="/img/work/saraiva-s.webp" srcset="/img/work/saraiva-s.webp 960w, /img/work/saraiva.webp 1133w" sizes="(max-width: 1000px) 46vw, 24vw" width="1133" height="1600" alt="Jeans pocket embroidered in gold with the cover of 20,000 Leagues Under the Sea" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Saraiva</strong> <span>20,000 Leagues Under the Sea</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/wogofilmes.webp"><img src="/img/work/wogofilmes-s.webp" srcset="/img/work/wogofilmes-s.webp 960w, /img/work/wogofilmes.webp 1898w" sizes="(max-width: 1000px) 46vw, 24vw" width="1898" height="964" alt="WOGO Filmes home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>WOGO Filmes</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/decoskin.webp"><img src="/img/work/decoskin-s.webp" srcset="/img/work/decoskin-s.webp 960w, /img/work/decoskin.webp 1899w" sizes="(max-width: 1000px) 46vw, 24vw" width="1899" height="988" alt="DecoSkin home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>DecoSkin</strong> <span>VTEX store</span></figcaption>
+        </figure>
+        <figure class="cell wide" data-kind="campaign">
+          <a href="/img/work/kibon-clock.webp"><img src="/img/work/kibon-clock-s.webp" srcset="/img/work/kibon-clock-s.webp 960w, /img/work/kibon-clock.webp 2560w" sizes="(max-width: 1000px) 94vw, 48vw" width="2560" height="1440" alt="Giant ice cream bar with a digital clock standing in a city square" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Kibon Clock</strong> <span>Street activation</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/ffwd.webp"><img src="/img/work/ffwd-s.webp" srcset="/img/work/ffwd-s.webp 960w, /img/work/ffwd.webp 1897w" sizes="(max-width: 1000px) 46vw, 24vw" width="1897" height="968" alt="FFWD home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>FFWD</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/bidaot.mp4"><video src="/img/work/bidaot.mp4" poster="/img/work/bidaot.webp" width="1280" height="682" aria-label="Recording of a character walking through a town in the game" muted loop playsinline preload="none"></video></a>
+          <figcaption><strong>BIDAOT</strong> <span>Online game</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/instaxmmrs.webp"><img src="/img/work/instaxmmrs-s.webp" srcset="/img/work/instaxmmrs-s.webp 960w, /img/work/instaxmmrs.webp 1908w" sizes="(max-width: 1000px) 46vw, 24vw" width="1908" height="966" alt="instaxmmrs home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>instaxmmrs</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell tall uber" data-kind="campaign">
+          <a href="/img/work/uber.webp"><img src="/img/work/uber.webp" width="300" height="532" alt="Uber app screen offering the UberTRIO option on a map of São Paulo" loading="lazy" decoding="async"></a>
+          <figcaption><strong>UberTRIO</strong> <span>In-app activation</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/bblend-maquinas.webp"><img src="/img/work/bblend-maquinas-s.webp" srcset="/img/work/bblend-maquinas-s.webp 960w, /img/work/bblend-maquinas.webp 1894w" sizes="(max-width: 1000px) 46vw, 24vw" width="1894" height="950" alt="B.blend Máquinas home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>B.blend Máquinas</strong> <span>VTEX store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/benditocheiroart.webp"><img src="/img/work/benditocheiroart-s.webp" srcset="/img/work/benditocheiroart-s.webp 960w, /img/work/benditocheiroart.webp 1902w" sizes="(max-width: 1000px) 46vw, 24vw" width="1902" height="970" alt="Bendito Cheiro Art home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Bendito Cheiro Art</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell wide" data-kind="campaign">
+          <a href="/img/work/absolut.webp"><img src="/img/work/absolut-s.webp" srcset="/img/work/absolut-s.webp 960w, /img/work/absolut.webp 1250w" sizes="(max-width: 1000px) 94vw, 48vw" width="1250" height="1008" alt="Absolut bottles packed in clear trays with fresh fruit" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Absolut</strong> <span>Packaging</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/petala.webp"><img src="/img/work/petala-s.webp" srcset="/img/work/petala-s.webp 960w, /img/work/petala.webp 1913w" sizes="(max-width: 1000px) 46vw, 24vw" width="1913" height="938" alt="Pétala Representações home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Pétala Representações</strong> <span>Site</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/spotz.webp"><img src="/img/work/spotz-s.webp" srcset="/img/work/spotz-s.webp 960w, /img/work/spotz.webp 1894w" sizes="(max-width: 1000px) 46vw, 24vw" width="1894" height="960" alt="Spotz Car home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Spotz Car</strong> <span>Online store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/scheduleme.mp4"><video src="/img/work/scheduleme.mp4" poster="/img/work/scheduleme.webp" width="1280" height="620" aria-label="Recording of a day being booked in the scheduling app" muted loop playsinline preload="none"></video></a>
+          <figcaption><strong>ScheduleMe</strong> <span>Scheduling app</span></figcaption>
+        </figure>
+        <figure class="cell tall" data-kind="campaign">
+          <a href="/img/work/barber.webp"><img src="/img/work/barber-s.webp" srcset="/img/work/barber-s.webp 960w, /img/work/barber.webp 1170w" sizes="(max-width: 1000px) 46vw, 24vw" width="1170" height="1841" alt="Website with two video interviews of each candidate, one with a recruiter and one with a barber" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Barber</strong> <span>Interview website</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/bad.webp"><img src="/img/work/bad-s.webp" srcset="/img/work/bad-s.webp 960w, /img/work/bad.webp 1899w" sizes="(max-width: 1000px) 46vw, 24vw" width="1899" height="868" alt="Bad Company home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Bad Company</strong> <span>Site</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/prodlab.webp"><img src="/img/work/prodlab-s.webp" srcset="/img/work/prodlab-s.webp 960w, /img/work/prodlab.webp 1885w" sizes="(max-width: 1000px) 46vw, 24vw" width="1885" height="954" alt="ProductLab home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>ProductLab</strong> <span>Shopify store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/santa.webp"><img src="/img/work/santa-s.webp" srcset="/img/work/santa-s.webp 960w, /img/work/santa.webp 1898w" sizes="(max-width: 1000px) 46vw, 24vw" width="1898" height="968" alt="Santa Contabilidade home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Santa Contabilidade</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell wide" data-kind="campaign">
+          <a href="/img/work/car.webp"><img src="/img/work/car-s.webp" srcset="/img/work/car-s.webp 960w, /img/work/car.webp 1440w" sizes="(max-width: 1000px) 94vw, 48vw" width="1440" height="808" alt="Title card reading The Car Scanner over a glitched photo of a car" loading="lazy" decoding="async"></a>
+          <figcaption><strong>The Car Scanner</strong> <span>Film</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/central.webp"><img src="/img/work/central-s.webp" srcset="/img/work/central-s.webp 960w, /img/work/central.webp 1900w" sizes="(max-width: 1000px) 46vw, 24vw" width="1900" height="964" alt="Central home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Central</strong> <span>Site</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/deco.webp"><img src="/img/work/deco-s.webp" srcset="/img/work/deco-s.webp 960w, /img/work/deco.webp 1896w" sizes="(max-width: 1000px) 46vw, 24vw" width="1896" height="966" alt="Deco home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Deco</strong> <span>VTEX store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/bdd-app.mp4"><video src="/img/work/bdd-app.mp4" poster="/img/work/bdd-app.webp" width="1280" height="716" aria-label="Recording of a harvest calendar being filled in" muted loop playsinline preload="none"></video></a>
+          <figcaption><strong>Botanic Daily Data</strong> <span>Dashboard</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/spdwd.webp"><img src="/img/work/spdwd-s.webp" srcset="/img/work/spdwd-s.webp 960w, /img/work/spdwd.webp 1903w" sizes="(max-width: 1000px) 46vw, 24vw" width="1903" height="970" alt="spdwd home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>spdwd</strong> <span>Site</span></figcaption>
+        </figure>
+        <figure class="cell wide" data-kind="campaign">
+          <a href="/img/work/ney.webp"><img src="/img/work/ney-s.webp" srcset="/img/work/ney-s.webp 960w, /img/work/ney.webp 2560w" sizes="(max-width: 1000px) 94vw, 48vw" width="2560" height="1440" alt="Film still of a young man in a denim shirt looking at the camera" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Ney</strong> <span>Film</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/manual.webp"><img src="/img/work/manual-s.webp" srcset="/img/work/manual-s.webp 960w, /img/work/manual.webp 1904w" sizes="(max-width: 1000px) 46vw, 24vw" width="1904" height="965" alt="Manual do Customer Success home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Manual do Customer Success</strong> <span>Landing page</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="store">
+          <a href="/img/work/bvl-store.webp"><img src="/img/work/bvl-store-s.webp" srcset="/img/work/bvl-store-s.webp 960w, /img/work/bvl-store.webp 1908w" sizes="(max-width: 1000px) 46vw, 24vw" width="1908" height="968" alt="Buena Vista Lab Store home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Buena Vista Lab Store</strong> <span>Online store</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="site">
+          <a href="/img/work/fecmt.webp"><img src="/img/work/fecmt-s.webp" srcset="/img/work/fecmt-s.webp 960w, /img/work/fecmt.webp 1901w" sizes="(max-width: 1000px) 46vw, 24vw" width="1901" height="964" alt="FECMT home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>FECMT</strong> <span>Site with CMS</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/easycontrol.mp4"><video src="/img/work/easycontrol.mp4" poster="/img/work/easycontrol.webp" width="1280" height="622" aria-label="Recording of charts and stock tables in the management app" muted loop playsinline preload="none"></video></a>
+          <figcaption><strong>EasyControl</strong> <span>Management app</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/store.webp"><img src="/img/work/store-s.webp" srcset="/img/work/store-s.webp 960w, /img/work/store.webp 1897w" sizes="(max-width: 1000px) 46vw, 24vw" width="1897" height="961" alt="My Favorites home page" loading="lazy" decoding="async"></a>
+          <figcaption><strong>My Favorites</strong> <span>Web app</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/chat.webp"><img src="/img/work/chat-s.webp" srcset="/img/work/chat-s.webp 960w, /img/work/chat.webp 1899w" sizes="(max-width: 1000px) 46vw, 24vw" width="1899" height="959" alt="Chat bot asking for a name and a city" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Chat Bot</strong> <span>Conversational form</span></figcaption>
+        </figure>
+        <figure class="cell" data-kind="app">
+          <a href="/img/work/stars.webp"><img src="/img/work/stars-s.webp" srcset="/img/work/stars-s.webp 960w, /img/work/stars.webp 1896w" sizes="(max-width: 1000px) 46vw, 24vw" width="1896" height="962" alt="Table of starred GitHub repositories" loading="lazy" decoding="async"></a>
+          <figcaption><strong>GitHub Stars</strong> <span>Web app</span></figcaption>
+        </figure>
+        <a class="cell ask" href="#contact"><span>Next on file</span><span class="big">Your project</span></a>
+      </div>
+    </section>
+
+    <section class="does" id="about">
+      <h2>We turn ideas into products, platforms, and prototypes that move brands forward.</h2>
+      <dl>
+        <div class="row"><dt class="big">Software</dt><dd>Custom platforms, e-commerce, and full-stack product engineering.</dd></div>
+        <div class="row"><dt class="big">Design</dt><dd>Product ideation, interfaces, and creative digital experiences.</dd></div>
+        <div class="row"><dt class="big">Advisory</dt><dd>Tech strategy, MVPs, and consulting for brands and startups.</dd></div>
+      </dl>
+    </section>
+
+    <section class="clients" id="clients">
+      <h2>Clients</h2>
+      <p>We work with organizations that lead their markets, from public institutions to global consumer brands.</p>
+      <ul class="big">
+        <li>Polícia Federal</li>
+        <li>Kibon</li>
+        <li>Uber</li>
+        <li>Gillette</li>
+        <li>Brastemp</li>
+        <li>Livraria Saraiva</li>
+        <li>Absolut</li>
+        <li>Deco Capinhas</li>
+      </ul>
+    </section>
+
+    <section class="lab" id="lab">
+      <div>
+        <h2>From the lab</h2>
+        <p>Small experiments with sound, code, and image. Open one and play.</p>
+      </div>
+      <ul>
+        <li><a href="/art/canvas/">Canvas</a></li>
+        <li><a href="/art/dvd/">DVD</a></li>
+        <li><a href="/art/moveglitch/">Move Glitch</a></li>
+        <li><a href="/art/musicpiano/">Music Piano</a></li>
+        <li><a href="/art/sandpiles/">Sandpiles</a></li>
+        <li><a href="/art/smile/">Smile</a></li>
+        <li><a href="/art/spotlight/">Spotlight</a></li>
+        <li><a href="/art/terraingenerator/">Terrain Generator</a></li>
+        <li><a href="/art/typesound/">Type Sound</a></li>
+        <li><a href="/art/virose/">Virose</a></li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <h2>Let’s work together</h2>
+        <p>Tell us about your idea. We’ll help you shape the right product, platform, or prototype.</p>
+        <a href="mailto:hi@buenavistalab.com">hi@buenavistalab.com</a>
+      </div>
+      <form name="contact" method="POST" action="/" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact">
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" autocomplete="email" required>
+        <label for="message">What are you building?</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="key" type="submit">Send message</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="mark"><div class="vista"><canvas data-scene="strata" aria-hidden="true"></canvas></div></div>
+    <div>
+      <p>São Paulo, BR</p>
+      <p>New Jersey, US</p>
+      <p>Düsseldorf, DE</p>
+      <p class="legal">Copyright © 2026 Buena Vista Lab, Ltda. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <dialog class="viewer" aria-label="Work viewer">
+    <div class="stage"></div>
+    <div class="controls">
+      <p aria-live="polite"></p>
+      <button type="button" data-go="-1" aria-label="Previous work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+      <button type="button" data-go="1" aria-label="Next work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+      <button type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11"/></svg></button>
+    </div>
+  </dialog>
+
+  <script type="module" src="/scripts/site.js"></script>
 </body>
+
 </html>
