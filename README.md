@@ -25,6 +25,7 @@ Static HTML, no build step. Netlify serves the repo root, so the home page is `i
 
 - `index.html`, `css/site.css`, `scripts/site.js`: the home page, dark only
 - `scripts/vista.js`: the living bitmap, a landscape with a hollow sun, also shown inside the big mark in the footer
+- `scripts/palette.js`: draws new colours for the bitmap, the buttons, and the accents on every page load
 - `scripts/fluid.js`: the small fluid that lets mouse and touch stir the bitmap; a click or tap splashes
 - `img/bvl.svg`: the striped BVL mark, drawn for the LabPad project
 - `img/`: web images, made from the originals in `assets/` and `home/assets/` by `bash scripts/build-images.sh` (needs `cwebp`, `ffmpeg`, `rsvg-convert`, and `node`)

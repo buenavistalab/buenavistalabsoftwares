@@ -3,8 +3,9 @@
 // Mouse and touch stir it through a small fluid (fluid.js).
 import { Fluid, SCALE } from './fluid.js';
 
-const NAVY = [2, 3, 15], BLACK = [0, 0, 0], LIME = [200, 255, 61], MINT = [139, 240, 196],
-  BLUE = [36, 52, 214], DEEP = [38, 22, 92], PURPLE = [176, 54, 190], PLUM = [120, 36, 156];
+const NAVY = [2, 3, 15], BLACK = [0, 0, 0];
+// The house colours, used for the share image. Pages draw their own (palette.js).
+const HOUSE = { edge: [200, 255, 61], foam: [139, 240, 196], skin: [36, 52, 214], deep: [38, 22, 92], ground: [176, 54, 190], shade: [120, 36, 156] };
 
 const hash = (x, y, z = 0) => {
   let h = (Math.imul(x, 374761393) + Math.imul(y, 668265263) + Math.imul(z, 1274126177)) | 0;
@@ -34,7 +35,8 @@ function land(x, y, aspect, t) {
 // Rolling strata with no sky, used inside the big mark.
 const strata = (x, y, aspect, t) => 0.3 * noise(x * 2.4 + t * 0.03, y * 3.2 - t * 0.02) - 0.035;
 
-export function paint(data, cols, rows, t, fluid = null, scene = 'land') {
+export function paint(data, cols, rows, t, fluid = null, scene = 'land', inks = HOUSE) {
+  const { edge: EDGE, foam: FOAM, skin: SKIN, deep: DEEP, ground: GROUND, shade: SHADE } = inks;
   const isLand = scene === 'land', box = isLand ? Math.min(rows, cols * 0.95) : rows, top = rows - box, aspect = cols / box;
   const field = isLand ? land : strata, stirred = fluid && fluid.energy;
   for (let r = 0, i = 0; r < rows; r++) for (let c = 0; c < cols; c++, i += 4) {
@@ -57,13 +59,13 @@ export function paint(data, cols, rows, t, fluid = null, scene = 'land') {
     const wall = 0.052 + 0.03 * n;
     let ink;
     if (d < 0) {
-      if (!isLand) ink = h > 0.86 ? BLUE : DEEP;
-      else if (d > -0.2 && h > 0.9982) ink = LIME;
+      if (!isLand) ink = h > 0.86 ? SKIN : DEEP;
+      else if (d > -0.2 && h > 0.9982) ink = EDGE;
       else ink = depth > -0.13 - 0.1 * noise(x * 2.2, 3) ? BLACK : NAVY;
-    } else if (d < 0.011) ink = h > 0.45 ? LIME : h > 0.2 ? MINT : BLUE;
-    else if (d < wall) ink = h < 0.44 ? BLUE : h < 0.64 ? BLACK : h < 0.83 ? MINT : h < 0.95 ? PURPLE : LIME;
-    else if (d < wall + 0.055) ink = h > 0.985 ? MINT : c % 2 ? (h > 0.75 ? BLUE : DEEP) : (h > 0.8 ? BLUE : PLUM);
-    else ink = h > 0.975 ? BLUE : (c + r) % 2 ? PURPLE : PLUM;
+    } else if (d < 0.011) ink = h > 0.45 ? EDGE : h > 0.2 ? FOAM : SKIN;
+    else if (d < wall) ink = h < 0.44 ? SKIN : h < 0.64 ? BLACK : h < 0.83 ? FOAM : h < 0.95 ? GROUND : EDGE;
+    else if (d < wall + 0.055) ink = h > 0.985 ? FOAM : c % 2 ? (h > 0.75 ? SKIN : DEEP) : (h > 0.8 ? SKIN : SHADE);
+    else ink = h > 0.975 ? SKIN : (c + r) % 2 ? GROUND : SHADE;
     data[i] = ink[0]; data[i + 1] = ink[1]; data[i + 2] = ink[2]; data[i + 3] = 255;
   }
 }
@@ -75,7 +77,7 @@ export function mount(canvas) {
   let image, fluid, cell = 5, seen = false, last = 0, raf = 0, touched = false;
 
   const draw = (now) => {
-    paint(image.data, image.width, image.height, calm.matches ? 20 : 20 + now / 1000, fluid, scene);
+    paint(image.data, image.width, image.height, calm.matches ? 20 : 20 + now / 1000, fluid, scene, globalThis.bvlDrawn);
     ctx.putImageData(image, 0, 0);
   };
   const size = () => {
